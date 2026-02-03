@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="spring-ai-ollam" />
+        <module name="tool-calling-example" />
+        <module name="help-desk-backend" />
+      </profile>
+      <profile name="Annotation profile for spring-ai-openai" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.38/lombok-1.18.38.jar" />
+        </processorPath>
+        <module name="spring-ai-openai" />
+        <module name="memory_app" />
+        <module name="advisor-app" />
+        <module name="advance_rag" />
+        <module name="spring-ai-openai (1)" />
+        <module name="rag_app" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="advance_rag" options="-parameters" />
+      <module name="advisor-app" options="-parameters" />
+      <module name="help-desk-backend" options="-parameters" />
+      <module name="memory_app" options="-parameters" />
+      <module name="rag_app" options="-parameters" />
+      <module name="spring-ai-ollam" options="-parameters" />
+      <module name="spring-ai-openai" options="-parameters" />
+      <module name="spring-ai-openai (1)" options="-parameters" />
+      <module name="tool-calling-example" options="-parameters" />
+    </option>
+  </component>
+</project>

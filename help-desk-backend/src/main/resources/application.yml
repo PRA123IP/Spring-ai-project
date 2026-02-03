@@ -1,0 +1,61 @@
+spring:
+  application:
+    name: help-desk-backend
+
+  profiles:
+    active: dev
+
+  # ===============================
+  # DATASOURCE (PostgreSQL)
+  # ===============================
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: pradipgiri
+    password: pradip
+    driver-class-name: org.postgresql.Driver
+
+  # ===============================
+  # JPA / HIBERNATE
+  # ===============================
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        default_schema: student_management
+
+  # ===============================
+  # SPRING AI - OLLAMA
+  # ===============================
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        options:
+          model: llama3.1:8b
+          temperature: 0.3
+          max-tokens: 500
+
+    chat:
+      memory:
+        repository:
+          jdbc:
+            initialize-schema: always
+
+server:
+  port: 8080
+
+logging:
+  level:
+    org:
+      springframework:
+        ai:
+          chat:
+            client:
+              advisor: DEBUG
+
+another:
+  student: true
